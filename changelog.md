@@ -1,3 +1,7 @@
+# 2.10.1
+
+Updated for patch 12.1.7.
+
 # 2.10.0
 
 Added support for Forever.
